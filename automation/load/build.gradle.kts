@@ -1,7 +1,7 @@
 plugins {
     alias(libs.plugins.kotlin.jvm)
     alias(libs.plugins.kotlin.allopen)
-    id("io.gatling.gradle") version "3.16.0"
+    id("io.gatling.gradle") version "3.16.1"
 }
 
 buildscript {
