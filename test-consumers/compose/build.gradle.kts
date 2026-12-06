@@ -20,7 +20,7 @@ allprojects {
     plugins.withType<YarnPlugin> {
         extensions.configure<YarnRootExtension> {
             resolution("diff", "8.0.3")
-            resolution("ws", "8.21.0")
+            resolution("ws", "8.23.0")
             resolution("serialize-javascript", "7.1.3") // Review once Mocha 12 is released and used.
         }
     }
