@@ -22,18 +22,18 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@rsbuild/core": "2.3.5",
+    "@rsbuild/core": "2.3.10",
     "@rsbuild/plugin-react": "^2.1.1",
     "@rsbuild/plugin-type-check": "^2.0.0",
     "@rstest/core": "^0.12.6",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "happy-dom": "^21.0.4",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "@rstest/core": {
