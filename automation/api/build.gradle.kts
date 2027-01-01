@@ -43,7 +43,7 @@ dependencies {
                 |Commons Codec 1.11
             """.trimMargin())
         }
-        implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0") {
+        implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1") {
             // Needs Rest Assured to replace its JSON schema validation library with a maintained one.
             because("""
                 |Rest Assured 5.4 brings in
@@ -52,7 +52,7 @@ dependencies {
                 |Jackson Databind 2.11.0
             """.trimMargin())
         }
-        implementation("org.mozilla:rhino:1.9.2") {
+        implementation("org.mozilla:rhino:1.9.3") {
             // Needs Rest Assured to replace its JSON schema validation library with a maintained one.
             because("""
                 |Rest Assured 5.4 brings in
