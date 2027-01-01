@@ -24,7 +24,7 @@
   "devDependencies": {
     "@rsbuild/core": "2.3.5",
     "@rsbuild/plugin-react": "^2.1.1",
-    "@rsbuild/plugin-type-check": "^1.6.1",
+    "@rsbuild/plugin-type-check": "^2.0.0",
     "@rstest/core": "^0.12.6",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
